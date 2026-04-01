@@ -1,3 +1,5 @@
 date,amount,category,description
 01-02-2025,12500,Income,Wages
 01-04-2026,1200.0,Expense,Shoes
+01-04-2026,500.0,Income,gig
+04-04-2026,5000.0,Income,Gambling
